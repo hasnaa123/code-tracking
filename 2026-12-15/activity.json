@@ -2,9 +2,9 @@
   "date": "2026-12-15",
   "projects": {
     "credit-risk-platform": {
-      "totalLinesAdded": 56,
-      "totalLinesRemoved": 41,
-      "totalActiveTime": 19,
+      "totalLinesAdded": 143,
+      "totalLinesRemoved": 76,
+      "totalActiveTime": 25,
       "files": {
         "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\000_reset.sql": [
           {
@@ -273,6 +273,78 @@
               "removed": []
             },
             "duration": 0,
+            "language": "sql"
+          }
+        ],
+        "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\tests\\001_customer_tests.sql": [
+          {
+            "timestamp": "2026-12-15T23:18:54.985Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\tests\\001_customer_tests.sql",
+            "fileType": ".sql",
+            "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 2,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-15T23:18:55.987Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\tests\\001_customer_tests.sql",
+            "fileType": ".sql",
+            "linesAdded": 14,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-15T23:19:07.088Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\tests\\001_customer_tests.sql",
+            "fileType": ".sql",
+            "linesAdded": 37,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-15T23:19:12.119Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\tests\\001_customer_tests.sql",
+            "fileType": ".sql",
+            "linesAdded": 0,
+            "linesRemoved": 35,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-15T23:19:17.691Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\tests\\001_customer_tests.sql",
+            "fileType": ".sql",
+            "linesAdded": 35,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
             "language": "sql"
           }
         ]
