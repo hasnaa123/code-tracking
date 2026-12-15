@@ -3,7 +3,7 @@
   "projects": {
     "credit-risk-platform": {
       "totalLinesAdded": 56,
-      "totalLinesRemoved": 40,
+      "totalLinesRemoved": 41,
       "totalActiveTime": 19,
       "files": {
         "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\000_reset.sql": [
@@ -259,6 +259,20 @@
               "removed": []
             },
             "duration": 1,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-15T23:17:23.194Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\001_customer.sql",
+            "fileType": ".sql",
+            "linesAdded": 0,
+            "linesRemoved": 1,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
             "language": "sql"
           }
         ]
