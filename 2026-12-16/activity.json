@@ -3,8 +3,8 @@
   "projects": {
     "credit-risk-platform": {
       "totalLinesAdded": 83,
-      "totalLinesRemoved": 24,
-      "totalActiveTime": 54,
+      "totalLinesRemoved": 49,
+      "totalActiveTime": 56,
       "files": {
         "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\001_customer.sql": [
           {
@@ -631,6 +631,48 @@
             "fileType": ".sql",
             "linesAdded": 0,
             "linesRemoved": 1,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-16T21:58:55.247Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\tests\\001_customer_tests.sql",
+            "fileType": ".sql",
+            "linesAdded": 0,
+            "linesRemoved": 21,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-16T21:59:10.141Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\tests\\001_customer_tests.sql",
+            "fileType": ".sql",
+            "linesAdded": 0,
+            "linesRemoved": 2,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-16T21:59:14.810Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\tests\\001_customer_tests.sql",
+            "fileType": ".sql",
+            "linesAdded": 0,
+            "linesRemoved": 2,
             "projectName": "credit-risk-platform",
             "content": {
               "added": [],
