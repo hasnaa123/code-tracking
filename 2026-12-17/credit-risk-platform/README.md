@@ -4,16 +4,17 @@
 
 | Stat                   | Value                                                             |
 | ---------------------- | ----------------------------------------------------------------- |
-| **Lines Added** (➕)   | 36                                          |
-| **Lines Removed** (➖) | 3                                        |
-| **Net Change** (↕)    | 33                |
-| **Active Time** (⌚)   | 34 minutes |
+| **Lines Added** (➕)   | 42                                          |
+| **Lines Removed** (➖) | 5                                        |
+| **Net Change** (↕)    | 37                |
+| **Active Time** (⌚)   | 45 minutes |
 
 
 ## Modified Files
 - **000_reset.sql** (+2, -0)
 - **002_product_type.sql** (+12, -0)
-- **003_loan_product.sql** (+22, -3)
+- **003_loan_product.sql** (+23, -5)
+- **001_product_types.sql** (+5, -0)
 
 ## Visualizations
 
@@ -22,7 +23,7 @@
 ```mermaid
 pie showData
 title Lines changed by file type
-".sql" : 39
+".sql" : 47
 ```
 
 ### By Hour (Estimated Activity Count)
@@ -31,8 +32,8 @@ title Lines changed by file type
 pie showData
 title Coding activity by hour (count of changes)
 "21h" : 6
-"22h" : 20
+"22h" : 25
 ```
 
 
-> **Last Updated:** 12/17/2026, 10:47:53 PM
+> **Last Updated:** 12/17/2026, 10:52:53 PM
