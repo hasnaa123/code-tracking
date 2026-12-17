@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-17",
+  "projects": {
+    "credit-risk-platform": {
+      "totalLinesAdded": 2,
+      "totalLinesRemoved": 0,
+      "totalActiveTime": 1,
+      "files": {
+        "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\000_reset.sql": [
+          {
+            "timestamp": "2026-12-17T21:51:48.765Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\000_reset.sql",
+            "fileType": ".sql",
+            "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-17T21:52:06.301Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\000_reset.sql",
+            "fileType": ".sql",
+            "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          }
+        ]
+      },
+      "languageStats": {
+        "sql": 1
+      },
+      "changeFrequency": {
+        "21": 1
+      },
+      "topFiles": [
+        "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\000_reset.sql"
+      ],
+      "averageChangeSize": 1
+    }
+  },
+  "totalActiveTime": 1,
+  "totalProjects": 1,
+  "totalFiles": 1,
+  "mostActiveHours": [
+    21
+  ],
+  "mostUsedLanguages": [
+    "sql"
+  ]
+}
