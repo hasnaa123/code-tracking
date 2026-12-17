@@ -2,9 +2,9 @@
   "date": "2026-12-17",
   "projects": {
     "credit-risk-platform": {
-      "totalLinesAdded": 2,
+      "totalLinesAdded": 11,
       "totalLinesRemoved": 0,
-      "totalActiveTime": 1,
+      "totalActiveTime": 6,
       "files": {
         "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\000_reset.sql": [
           {
@@ -24,6 +24,64 @@
           {
             "timestamp": "2026-12-17T21:52:06.301Z",
             "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\000_reset.sql",
+            "fileType": ".sql",
+            "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          }
+        ],
+        "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\002_product_type.sql": [
+          {
+            "timestamp": "2026-12-17T21:53:59.437Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\002_product_type.sql",
+            "fileType": ".sql",
+            "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 2,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-17T21:54:08.615Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\002_product_type.sql",
+            "fileType": ".sql",
+            "linesAdded": 6,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-17T21:54:11.173Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\002_product_type.sql",
+            "fileType": ".sql",
+            "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-17T21:54:12.994Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\002_product_type.sql",
             "fileType": ".sql",
             "linesAdded": 1,
             "linesRemoved": 0,
