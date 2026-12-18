@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-18",
+  "projects": {
+    "credit-risk-platform": {
+      "totalLinesAdded": 57,
+      "totalLinesRemoved": 0,
+      "totalActiveTime": 3,
+      "files": {
+        "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\tests\\002_product_type_tests.sql": [
+          {
+            "timestamp": "2026-12-18T21:27:18.510Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\tests\\002_product_type_tests.sql",
+            "fileType": ".sql",
+            "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-18T21:27:20.890Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\tests\\002_product_type_tests.sql",
+            "fileType": ".sql",
+            "linesAdded": 17,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          }
+        ],
+        "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\tests\\003_loan_product_tests.sql": [
+          {
+            "timestamp": "2026-12-18T21:27:56.316Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\tests\\003_loan_product_tests.sql",
+            "fileType": ".sql",
+            "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-18T21:27:57.338Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\tests\\003_loan_product_tests.sql",
+            "fileType": ".sql",
+            "linesAdded": 38,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          }
+        ]
+      },
+      "languageStats": {
+        "sql": 3
+      },
+      "changeFrequency": {
+        "21": 3
+      },
+      "topFiles": [
+        "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\tests\\002_product_type_tests.sql",
+        "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\tests\\003_loan_product_tests.sql"
+      ],
+      "averageChangeSize": 14.25
+    }
+  },
+  "totalActiveTime": 3,
+  "totalProjects": 1,
+  "totalFiles": 2,
+  "mostActiveHours": [
+    21
+  ],
+  "mostUsedLanguages": [
+    "sql"
+  ]
+}
