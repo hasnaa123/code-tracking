@@ -2,7 +2,7 @@
   "date": "2026-12-18",
   "projects": {
     "credit-risk-platform": {
-      "totalLinesAdded": 57,
+      "totalLinesAdded": 60,
       "totalLinesRemoved": 0,
       "totalActiveTime": 3,
       "files": {
@@ -33,6 +33,20 @@
               "removed": []
             },
             "duration": 1,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-18T22:06:36.057Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\tests\\002_product_type_tests.sql",
+            "fileType": ".sql",
+            "linesAdded": 3,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
             "language": "sql"
           }
         ],
