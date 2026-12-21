@@ -2,7 +2,7 @@
   "date": "2026-12-21",
   "projects": {
     "TaskForge": {
-      "totalLinesAdded": 5,
+      "totalLinesAdded": 6,
       "totalLinesRemoved": 2,
       "totalActiveTime": 3,
       "files": {
@@ -75,6 +75,20 @@
               "removed": []
             },
             "duration": 1,
+            "language": "java"
+          },
+          {
+            "timestamp": "2026-12-21T21:41:04.437Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\TaskForge\\backend\\src\\main\\java\\com\\taskforge\\backend\\Task.java",
+            "fileType": ".java",
+            "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "TaskForge",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
             "language": "java"
           }
         ]
