@@ -4,14 +4,16 @@
 
 | Stat                   | Value                                                             |
 | ---------------------- | ----------------------------------------------------------------- |
-| **Lines Added** (➕)   | 33                                          |
-| **Lines Removed** (➖) | 9                                        |
-| **Net Change** (↕)    | 24                |
-| **Active Time** (⌚)   | 30 minutes |
+| **Lines Added** (➕)   | 50                                          |
+| **Lines Removed** (➖) | 11                                        |
+| **Net Change** (↕)    | 39                |
+| **Active Time** (⌚)   | 40 minutes |
 
 
 ## Modified Files
 - **Task.java** (+33, -9)
+- **TaskPriority.java** (+11, -2)
+- **TaskEngine.java** (+6, -0)
 
 ## Visualizations
 
@@ -20,7 +22,7 @@
 ```mermaid
 pie showData
 title Lines changed by file type
-".java" : 42
+".java" : 61
 ```
 
 ### By Hour (Estimated Activity Count)
@@ -29,8 +31,8 @@ title Lines changed by file type
 pie showData
 title Coding activity by hour (count of changes)
 "21h" : 10
-"22h" : 18
+"22h" : 25
 ```
 
 
-> **Last Updated:** 12/21/2026, 10:47:01 PM
+> **Last Updated:** 12/21/2026, 10:52:01 PM
