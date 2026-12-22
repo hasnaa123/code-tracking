@@ -301,9 +301,9 @@
       "averageChangeSize": 5
     },
     "credit-risk-platform": {
-      "totalLinesAdded": 14,
+      "totalLinesAdded": 24,
       "totalLinesRemoved": 4,
-      "totalActiveTime": 7,
+      "totalActiveTime": 9,
       "files": {
         "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\004_analyst.sql": [
           {
@@ -405,6 +405,50 @@
             },
             "duration": 1,
             "language": "json"
+          }
+        ],
+        "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\005_loan_application.sql": [
+          {
+            "timestamp": "2026-12-22T23:11:24.173Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\005_loan_application.sql",
+            "fileType": ".sql",
+            "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-22T23:11:25.185Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\005_loan_application.sql",
+            "fileType": ".sql",
+            "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-22T23:11:33.734Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\005_loan_application.sql",
+            "fileType": ".sql",
+            "linesAdded": 8,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
           }
         ]
       },
