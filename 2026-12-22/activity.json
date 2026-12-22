@@ -301,9 +301,9 @@
       "averageChangeSize": 5
     },
     "credit-risk-platform": {
-      "totalLinesAdded": 10,
+      "totalLinesAdded": 13,
       "totalLinesRemoved": 4,
-      "totalActiveTime": 3,
+      "totalActiveTime": 4,
       "files": {
         "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\004_analyst.sql": [
           {
@@ -361,6 +361,36 @@
             },
             "duration": 1,
             "language": "sql"
+          }
+        ],
+        "c:\\Users\\dal\\Desktop\\credit-risk-platform\\.vscode\\settings.json": [
+          {
+            "timestamp": "2026-12-22T22:57:01.053Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\.vscode\\settings.json",
+            "fileType": ".json",
+            "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "json"
+          },
+          {
+            "timestamp": "2026-12-22T22:57:01.388Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\.vscode\\settings.json",
+            "fileType": ".json",
+            "linesAdded": 2,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "json"
           }
         ]
       },
