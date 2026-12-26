@@ -2,9 +2,9 @@
   "date": "2026-12-26",
   "projects": {
     "credit-risk-platform": {
-      "totalLinesAdded": 10,
-      "totalLinesRemoved": 0,
-      "totalActiveTime": 2,
+      "totalLinesAdded": 11,
+      "totalLinesRemoved": 1,
+      "totalActiveTime": 3,
       "files": {
         "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\006_credit_assessment.sql": [
           {
@@ -41,6 +41,34 @@
             "fileType": ".sql",
             "linesAdded": 1,
             "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-26T21:07:31.595Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\006_credit_assessment.sql",
+            "fileType": ".sql",
+            "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-26T21:08:08.120Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\006_credit_assessment.sql",
+            "fileType": ".sql",
+            "linesAdded": 0,
+            "linesRemoved": 1,
             "projectName": "credit-risk-platform",
             "content": {
               "added": [],
