@@ -2,9 +2,9 @@
   "date": "2026-12-26",
   "projects": {
     "credit-risk-platform": {
-      "totalLinesAdded": 18,
+      "totalLinesAdded": 30,
       "totalLinesRemoved": 1,
-      "totalActiveTime": 13,
+      "totalActiveTime": 16,
       "files": {
         "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\006_credit_assessment.sql": [
           {
@@ -166,6 +166,66 @@
             "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\006_credit_assessment.sql",
             "fileType": ".sql",
             "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          }
+        ],
+        "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\loan.sql": [
+          {
+            "timestamp": "2026-12-26T22:19:31.363Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\loan.sql",
+            "fileType": ".sql",
+            "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "sql"
+          }
+        ],
+        "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\007_loan.sql": [
+          {
+            "timestamp": "2026-12-26T22:20:05.712Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\007_loan.sql",
+            "fileType": ".sql",
+            "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-26T22:20:07.960Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\007_loan.sql",
+            "fileType": ".sql",
+            "linesAdded": 2,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-26T22:20:17.120Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\007_loan.sql",
+            "fileType": ".sql",
+            "linesAdded": 8,
             "linesRemoved": 0,
             "projectName": "credit-risk-platform",
             "content": {
