@@ -4,16 +4,18 @@
 
 | Stat                   | Value                                                             |
 | ---------------------- | ----------------------------------------------------------------- |
-| **Lines Added** (➕)   | 38                                          |
+| **Lines Added** (➕)   | 46                                          |
 | **Lines Removed** (➖) | 2                                        |
-| **Net Change** (↕)    | 36                |
-| **Active Time** (⌚)   | 26 minutes |
+| **Net Change** (↕)    | 44                |
+| **Active Time** (⌚)   | 33 minutes |
 
 
 ## Modified Files
 - **006_credit_assessment.sql** (+18, -2)
 - **loan.sql** (+1, -0)
 - **007_loan.sql** (+19, -0)
+- **000_reset.sql** (+7, -0)
+- **005_loan_application.sql** (+1, -0)
 
 ## Visualizations
 
@@ -22,7 +24,7 @@
 ```mermaid
 pie showData
 title Lines changed by file type
-".sql" : 40
+".sql" : 48
 ```
 
 ### By Hour (Estimated Activity Count)
@@ -33,8 +35,8 @@ title Coding activity by hour (count of changes)
 "20h" : 3
 "21h" : 9
 "22h" : 10
-"23h" : 1
+"23h" : 6
 ```
 
 
-> **Last Updated:** 12/26/2026, 11:05:20 PM
+> **Last Updated:** 12/26/2026, 11:25:20 PM
