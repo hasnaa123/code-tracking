@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-26",
+  "projects": {
+    "credit-risk-platform": {
+      "totalLinesAdded": 10,
+      "totalLinesRemoved": 0,
+      "totalActiveTime": 2,
+      "files": {
+        "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\006_credit_assessment.sql": [
+          {
+            "timestamp": "2026-12-26T20:55:42.046Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\006_credit_assessment.sql",
+            "fileType": ".sql",
+            "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-26T20:55:57.023Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\006_credit_assessment.sql",
+            "fileType": ".sql",
+            "linesAdded": 8,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-26T20:56:30.108Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\006_credit_assessment.sql",
+            "fileType": ".sql",
+            "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          }
+        ]
+      },
+      "languageStats": {
+        "sql": 2
+      },
+      "changeFrequency": {
+        "20": 2
+      },
+      "topFiles": [
+        "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\006_credit_assessment.sql"
+      ],
+      "averageChangeSize": 3.3333333333333335
+    }
+  },
+  "totalActiveTime": 2,
+  "totalProjects": 1,
+  "totalFiles": 1,
+  "mostActiveHours": [
+    20
+  ],
+  "mostUsedLanguages": [
+    "sql"
+  ]
+}
