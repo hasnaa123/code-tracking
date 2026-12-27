@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-27",
+  "projects": {
+    "credit-risk-platform": {
+      "totalLinesAdded": 6,
+      "totalLinesRemoved": 6,
+      "totalActiveTime": 3,
+      "files": {
+        "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\000_reset.sql": [
+          {
+            "timestamp": "2026-12-26T23:35:48.608Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\000_reset.sql",
+            "fileType": ".sql",
+            "linesAdded": 0,
+            "linesRemoved": 4,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-26T23:36:01.133Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\000_reset.sql",
+            "fileType": ".sql",
+            "linesAdded": 4,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          }
+        ],
+        "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\005_loan_application.sql": [
+          {
+            "timestamp": "2026-12-26T23:35:48.561Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\005_loan_application.sql",
+            "fileType": ".sql",
+            "linesAdded": 0,
+            "linesRemoved": 1,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-26T23:36:01.099Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\005_loan_application.sql",
+            "fileType": ".sql",
+            "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          }
+        ],
+        "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\006_credit_assessment.sql": [
+          {
+            "timestamp": "2026-12-26T23:35:48.653Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\006_credit_assessment.sql",
+            "fileType": ".sql",
+            "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "sql"
+          },
+          {
+            "timestamp": "2026-12-26T23:36:01.118Z",
+            "fileName": "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\006_credit_assessment.sql",
+            "fileType": ".sql",
+            "linesAdded": 0,
+            "linesRemoved": 1,
+            "projectName": "credit-risk-platform",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "sql"
+          }
+        ]
+      },
+      "languageStats": {
+        "sql": 3
+      },
+      "changeFrequency": {
+        "23": 3
+      },
+      "topFiles": [
+        "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\000_reset.sql",
+        "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\005_loan_application.sql",
+        "c:\\Users\\dal\\Desktop\\credit-risk-platform\\database\\schema\\006_credit_assessment.sql"
+      ],
+      "averageChangeSize": 2
+    }
+  },
+  "totalActiveTime": 2,
+  "totalProjects": 1,
+  "totalFiles": 3,
+  "mostActiveHours": [
+    23
+  ],
+  "mostUsedLanguages": [
+    "sql"
+  ]
+}
